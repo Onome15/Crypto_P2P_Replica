@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "728002232782",
+    "project_id": "carbon-co2",
+    "storage_bucket": "carbon-co2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:728002232782:android:799b61fc819a79cdd66b9f",
+        "android_client_info": {
+          "package_name": "com.example.co_2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCnNhMyihh8F0OgGAGP7a2B9TM_WrDwtrU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:728002232782:android:0e93c0423debf783d66b9f",
+        "android_client_info": {
+          "package_name": "com.example.crypto_p2p"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCnNhMyihh8F0OgGAGP7a2B9TM_WrDwtrU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
